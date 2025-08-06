@@ -23,11 +23,11 @@ Este é um projeto de galeria de arte virtual que permite aos usuários fazer up
 
 1.  **Clone o repositório:**
     ```bash
-    git clone https://github.com/seu-usuario/seu-repositorio.git
+    git clone https://github.com/WandersonFullStack/gallery-art
     ```
 2.  **Navegue até o diretório do projeto:**
     ```bash
-    cd seu-repositorio
+    cd gallery-art
     ```
 3.  **Abra o arquivo `index.html` em seu navegador:**
     Você pode simplesmente arrastar e soltar o arquivo `index.html` em uma nova aba do navegador, ou usar um servidor web local.
